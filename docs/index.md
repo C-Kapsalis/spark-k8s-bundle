@@ -80,3 +80,10 @@ Explanation <explanation/index>
 
 Contributing <contributing/index>
 ```
+
+```{toctree}
+:hidden:
+:maxdepth: 2
+
+Contribute <contribute/index>
+```
