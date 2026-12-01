@@ -73,3 +73,10 @@ How To <how-to/index>
 Reference <reference/index>
 Explanation <explanation/index>
 ```
+
+```{toctree}
+:hidden:
+:maxdepth: 2
+
+Contributing <contributing/index>
+```
