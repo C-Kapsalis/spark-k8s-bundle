@@ -166,7 +166,7 @@ juju integrate kyuubi-k8s:auth-db kyuubi-users
 
 Wait for all statuses to become `active`.
 
-{#connect}
+(kyuubi-connect)=
 ## Connect
 
 Expose the `kyuubi-k8s` app for external connection:
